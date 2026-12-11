@@ -1,0 +1,7 @@
+Registration complete
+Your API key is: 899286eb7b4b4c3295c3240dfb94bc20
+
+For help getting started please look at our getting started guide.
+
+We post API status updates and other news on our Twitter feed, so please follow us there if that's important to you:
+
